@@ -93,6 +93,24 @@ Ao executar os scripts, o sistema realiza a classificação dos dados e gera rel
 ## Projeto acadêmico
 
 **Projeto:** TelecomData  
+Desenvolvido como atividade acadêmica.
+---
+## Equipe e identificação acadêmica
+
+**Instituição:** Faculdade de Tecnologia de Jales – Fatec Jales
+
+**Curso:** Análise e Desenvolvimento de Sistemas (ADS)
+
+**Turma:** 4º semestre
+
 **Disciplina:** Sistemas Operacionais II
 
-Desenvolvido como atividade acadêmica.
+**Professor:** Prof. Me. Jorge Luís Gregório
+
+### Integrantes
+
+- Nátaly Karolaine Souza Pereira
+- Afonso Belchiyors Fernandes Dourado
+
+
+
