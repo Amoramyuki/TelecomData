@@ -1,0 +1,9 @@
+
+# Planilhas de entrada
+Entrada/*.xlsx
+Entrada/~$*.xlsx
+
+# Relatorios gerados
+Relatorios/*.csv
+Relatorios/*.txt
+Relatorios/*.xlsx
